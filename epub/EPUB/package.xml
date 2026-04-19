@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package version="3.0" xml:lang="en" unique-identifier="pub-id" prefix="cc: http://creativecommons.org/ns# rendition: http://www.idpf.org/vocab/rendition/# kotobee: https://www.kotobee.com/vocab# ibooks: http://vocabulary.itunes.apple.com/rdf/ibooks/vocabulary-extensions-1.0/" xmlns="http://www.idpf.org/2007/opf">
+    <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+
+        <dc:title id="title">Relasi dan Fungsi - Modul Ajar Berbasis Deep Learning</dc:title>
+
+        <dc:identifier id="pub-id">urn:uuid:cbe95902-d5f1-48f6-92f8-30708bd4420c</dc:identifier>
+        <meta name="cover" content="img11" />
+
+        <dc:creator>MARHANI</dc:creator>
+        <dc:publisher>N/A</dc:publisher>
+        <dc:rights>Kotobee</dc:rights>
+        <dc:language>en</dc:language>
+        <dc:description>No description available</dc:description>
+        <meta property="dcterms:modified">2026-04-19T10:24:33Z</meta>
+        <meta property="rendition:layout">reflowable</meta>
+        <meta property="rendition:orientation">auto</meta>
+        <meta property="ibooks:interactive">true</meta>
+        <meta property="ibooks:specified-fonts">false</meta>
+        <meta property="kotobee:version">1.9.5</meta>
+        <meta property="kotobee:build">3718</meta>
+        
+        
+
+        <!-- DAISY requirements -->
+        <meta property="schema:accessMode">textual</meta>
+        <meta property="schema:accessMode">visual</meta>
+        <meta property="schema:accessModeSufficient">textual, visual</meta>
+        <meta property="schema:accessibilityFeature">structuralNavigation</meta> 
+        <meta property="schema:accessibilityHazard">none</meta> 
+        <meta property="schema:accessibilitySummary">The publication contains structural and page navigation.</meta>
+
+
+    </metadata>
+    <manifest>
+        <item id="html0" href="xhtml/raw/sv2kl8.xhtml" media-type="application/xhtml+xml"/>
+<item id="html1" href="xhtml/raw/s26152.xhtml" media-type="application/xhtml+xml"/>
+<item id="html2" href="xhtml/raw/sc5aqr.xhtml" media-type="application/xhtml+xml"/>
+<item id="html3" href="xhtml/raw/s99ggj.xhtml" media-type="application/xhtml+xml"/>
+<item id="html4" href="xhtml/raw/squa3a.xhtml" media-type="application/xhtml+xml"/>
+<item id="html5" href="xhtml/raw/sgk1ve.xhtml" media-type="application/xhtml+xml"/>
+<item id="html6" href="xhtml/raw/s9irqi.xhtml" media-type="application/xhtml+xml"/>
+<item id="html7" href="xhtml/raw/sx4n2b.xhtml" media-type="application/xhtml+xml"/>
+<item id="html8" href="xhtml/raw/sgo5yz.xhtml" media-type="application/xhtml+xml"/>
+<item id="html9" href="xhtml/raw/se01tq.xhtml" media-type="application/xhtml+xml"/>
+<item id="contents" href="xhtml/raw/contents.xhtml"  properties="nav" media-type="application/xhtml+xml"/>
+<item id="ncx" href="xhtml/raw/contents.ncx"  media-type="application/x-dtbncx+xml"/>
+<item id="img0" href="imgs/1000914861.png" media-type="image/png"/>
+<item id="img1" href="imgs/1000914865.png" media-type="image/png"/>
+<item id="img2" href="imgs/1000914867.png" media-type="image/png"/>
+<item id="img3" href="imgs/1000914870.png" media-type="image/png"/>
+<item id="img4" href="imgs/1000914871.jpg" media-type="image/jpeg"/>
+<item id="img5" href="imgs/1000914876.jpg" media-type="image/jpeg"/>
+<item id="img6" href="imgs/1000914877.jpg" media-type="image/jpeg"/>
+<item id="img7" href="imgs/1000914878.png" media-type="image/png"/>
+<item id="img8" href="imgs/1000914879.jpg" media-type="image/jpeg"/>
+<item id="img9" href="imgs/1000914881.png" media-type="image/png"/>
+<item id="img10" href="imgs/1000914882.png" media-type="image/png"/>
+<item id="img11" href="imgs/cover1.png" properties="cover-image" media-type="image/png"/>
+<item id="img12" href="imgs/cuplikanlayar2026-03.png" media-type="image/png"/>
+<item id="img13" href="imgs/himpunan1.png" media-type="image/png"/>
+<item id="img14" href="imgs/img_1_17694319650691.jpg" media-type="image/jpeg"/>
+<item id="img15" href="imgs/relasi1.png" media-type="image/png"/>
+<item id="img16" href="imgs/thumbs/thumb_diagrampanah.png" media-type="image/png"/>
+<item id="img17" href="imgs/thumbs/thumb_img_2026010701.jpg" media-type="image/jpeg"/>
+<item id="img18" href="imgs/thumbs/thumb_img_2026010702.jpg" media-type="image/jpeg"/>
+<item id="img19" href="imgs/thumbs/thumb_img_2026010703.jpg" media-type="image/jpeg"/>
+<item id="img20" href="imgs/thumbs/thumb_kartesius.png" media-type="image/png"/>
+<item id="img21" href="imgs/unit1relasi.jpeg" media-type="image/jpeg"/>
+<item id="img22" href="../_kmeta/ktemplate/icon.png" media-type="image/png"/>
+
+    </manifest>
+    <spine toc="ncx">
+        <itemref idref="html0" properties="rendition:layout-reflowable"/>
+<itemref idref="html1" properties="rendition:layout-reflowable"/>
+<itemref idref="html2" properties="rendition:layout-reflowable"/>
+<itemref idref="html3" properties="rendition:layout-reflowable"/>
+<itemref idref="html4" properties="rendition:layout-reflowable"/>
+<itemref idref="html5" properties="rendition:layout-reflowable"/>
+<itemref idref="html6" properties="rendition:layout-reflowable"/>
+<itemref idref="html7" properties="rendition:layout-reflowable"/>
+<itemref idref="html8" properties="rendition:layout-reflowable"/>
+<itemref idref="html9" properties="rendition:layout-reflowable"/>
+
+    </spine>
+
+    
+    
+</package>
